@@ -1,0 +1,24 @@
+{
+  "name": "bg_remover_app_backend",
+  "version": "1.0.0",
+  "description": "This is the backend of BG Remover App by Habil Aris",
+  "keywords": [
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Habil Aris",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "multer": "^2.1.1",
+    "path": "^0.12.7"
+  }
+}

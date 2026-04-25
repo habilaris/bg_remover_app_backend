@@ -1,0 +1,5 @@
+node_modules/
+.env
+.venv/
+input_images/*
+output_images/*

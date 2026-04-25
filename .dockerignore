@@ -1,0 +1,6 @@
+node_modules
+.venv
+.git
+.gitignore
+input_images/*
+output_images/*
